@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanjana Navi — Biodata & Resume</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f7f5fb;font-family:Arial,sans-serif;color:#111}
+.top{display:flex;justify-content:center;gap:25px;padding:22px}
+.top button{background:none;border:0;font-size:15px;cursor:pointer;padding:9px 18px;border-radius:25px}
+.top button.active{background:#000;color:#fff}
+.wrap{max-width:950px;margin:10px auto 50px;padding:0 18px}
+.card{background:#fff;border-top:3px solid #a855f7;border-radius:8px;box-shadow:0 4px 25px #0001;padding:35px 45px;text-align:center}
+.small{letter-spacing:3px;font-size:12px;color:#555}
+.photo{width:130px;height:130px;border-radius:50%;object-fit:cover;border:3px solid #ddd;margin:22px 0 15px}
+h1{font-family:Georgia,serif;font-size:38px}
+.sub{margin:10px 0 25px;color:#333}
+.box{background:#fafafa;border:1px solid #eee;border-radius:8px;padding:16px;margin:14px 0}
+.box small{letter-spacing:2px;color:#777;font-size:11px}
+.box p{margin-top:7px;font-size:17px}
+.btn{background:linear-gradient(90deg,#7b2ff7,#c026d3);color:#fff;border:0;padding:14px 32px;border-radius:9px;font-size:16px;cursor:pointer;margin-top:20px}
+#resume{display:none;background:#fff;border-radius:8px;box-shadow:0 4px 25px #0001;padding:45px;text-align:left}
+.head{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #ddd;padding-bottom:20px}
+.head h1{font-size:34px}.head p{margin-top:8px}
+.right{text-align:right;line-height:1.6}
+h2{font-size:14px;letter-spacing:2px;margin:28px 0 12px}
+#resume p,#resume li{line-height:1.65;color:#222}
+.row{display:flex;justify-content:space-between;gap:20px;margin:14px 0}
+.row span{text-align:right;white-space:nowrap}
+ul{padding-left:20px}
+.bottom{display:flex;justify-content:center;gap:20px;margin-top:35px}
+.back{background:#fff;border:1px solid #ddd;padding:13px 25px;border-radius:9px;cursor:pointer}
+@media(max-width:650px){.card,#resume{padding:25px 18px}.head,.row{flex-direction:column}.right,.row span{text-align:left}}
+</style></head>
+<body>
+<div class="top">
+<button id="b1" class="active" onclick="showPage(1)">1. Biodata</button>
+<button id="b2" onclick="showPage(2)">2. Resume</button>
+</div>
+<div class="wrap">
+<section id="biodata" class="card">
+<p class="small">BIODATA</p>
+<img class="photo" src="photo.jpg" alt="Sanjana Navi">
+<h1>Sanjana Navi</h1>
+<p class="sub">B.E. Computer Science & Engineering • Belagavi, Karnataka</p>
+<div class="box"><small>DATE OF BIRTH</small><p>20 January 2006</p></div>
+<div class="box"><small>LANGUAGES</small><p>English, Kannada, Hindi</p></div>
+<div class="box"><small>PHONE</small><p>+91 8088090734</p></div>
+<div class="box"><small>EMAIL</small><p>sanjananavi529@gmail.com</p></div>
+<div class="box"><small>ADDRESS</small><p>Hidkal, Tq: Raibag, Dist: Belagavi, Karnataka</p></div>
+<button class="btn" onclick="showPage(2)">View Resume →</button>
+</section>
+
+<section id="resume">
+<div class="head"><div><h1>Sanjana Navi</h1><p>Computer Science & Engineering Student • Java Full-Stack & Python</p></div>
+<div class="right">sanjananavi529@gmail.com<br>+91 8088090734<br>Belagavi, Karnataka</div></div>
+
+<h2>PROFESSIONAL SUMMARY</h2>
+<p>Computer Science and Engineering student at Maratha Mandal Engineering College, Belagavi, skilled in Java Full Stack and Python, interested in building useful software projects and learning new technologies.</p>
+
+<h2>EDUCATION</h2>
+<div class="row"><p><b>B.E. in Computer Science and Engineering</b><br>Maratha Mandal Engineering College, Belagavi (VTU)</p><span>2024 - Present • CGPA: 6.62 / 10</span></div>
+<div class="row"><p><b>Pre-University Course (PUC / Class XII)</b><br>Ekalavya Science PU College, Harugeri</p><span>Completed 2024 • Percentage: 83%</span></div>
+<div class="row"><p><b>SSLC (Class X)</b><br>Pragati Proud Shale, Harugeri, Karnataka Secondary Education Examination Board</p><span>Completed 2022 • Percentage: 97.32%</span></div>
+
+<h2>PROJECTS</h2>
+<div class="row"><p><b>AI Based Traffic Management System</b></p><span>AI Project</span></div>
+<ul><li>Developed a system to manage traffic efficiently and reduce congestion using AI concepts.</li></ul>
+
+<h2>TECHNICAL SKILLS</h2>
+<ul><li>Java Full Stack</li><li>Python</li></ul>
+
+<div class="bottom">
+<button class="back" onclick="showPage(1)">← Back</button>
+<button class="btn" style="margin:0" onclick="window.print()">Download Resume</button>
+</div>
+</section>
+</div>
+<script>
+function showPage(n){
+biodata.style.display=n==1?'block':'none';
+resume.style.display=n==2?'block':'none';
+b1.classList.toggle('active',n==1);b2.classList.toggle('active',n==2);
+window.scrollTo(0,0)}
+</script>
+</body></html>
